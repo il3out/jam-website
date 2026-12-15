@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JAM Creative Agency | The creativity that pays for itself</title>
+<meta name="description" content="JAM is a Kuwait creative agency: digital ads, branding and design, strategy. Brands come to us to make money.">
+<meta property="og:title" content="JAM Creative Agency">
+<meta property="og:description" content="The creativity that pays for itself. Kuwait.">
+<meta name="theme-color" content="#791829">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<style>
+@font-face{font-family:"Samsung Sharp Sans";src:url(assets/fonts/samsungsharpsans.otf);font-weight:400;font-display:swap}
+@font-face{font-family:"Samsung Sharp Sans";src:url(assets/fonts/samsungsharpsans-medium.otf);font-weight:500;font-display:swap}
+@font-face{font-family:"Samsung Sharp Sans";src:url(assets/fonts/samsungsharpsans-bold.otf);font-weight:700;font-display:swap}
+:root{--jam:#791829;--deep:#5a0f1d;--ink:#3b0a13;--pink:#f3d6da;--line:rgba(255,255,255,.3);--pad:max(22px,5vw)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:transparent;color:#fff;font:400 18px/1.5 "Samsung Sharp Sans",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+/* the moving blob behind everything, after the glossy red orb of the @abdal icon */
+html{background:var(--jam)}
+.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#6a1223}
+.blobs i{position:absolute;display:block;filter:blur(48px);will-change:transform;opacity:.9}
+.blobs .b1{width:78vmax;height:78vmax;left:-22vmax;top:-18vmax;background:radial-gradient(circle at 35% 35%,#93203a 0%,#7d1a2d 45%,#6a1223 75%);animation:m1 14s ease-in-out infinite alternate}
+.blobs .b2{width:62vmax;height:62vmax;right:-24vmax;top:28vh;background:radial-gradient(circle at 60% 40%,#a82541 0%,#861c31 45%,#6a1223 75%);opacity:.8;animation:m2 17s ease-in-out infinite alternate}
+.blobs .b3{width:52vmax;height:52vmax;left:6vmax;bottom:-26vmax;background:radial-gradient(circle at 50% 50%,#3a0814 0%,#4e0d1b 55%,transparent 75%);animation:m3 15s ease-in-out infinite alternate}
+@keyframes m1{0%{transform:translate(0,0) rotate(0) scale(1);border-radius:46% 54% 60% 40%/50% 40% 60% 50%}50%{transform:translate(14vmax,10vmax) rotate(40deg) scale(1.12);border-radius:60% 40% 38% 62%/45% 60% 40% 55%}100%{transform:translate(4vmax,22vmax) rotate(80deg) scale(.95);border-radius:40% 60% 55% 45%/60% 40% 55% 45%}}
+@keyframes m2{0%{transform:translate(0,0) rotate(0) scale(1);border-radius:55% 45% 40% 60%/50% 55% 45% 50%}50%{transform:translate(-18vmax,-8vmax) rotate(-35deg) scale(1.15);border-radius:42% 58% 60% 40%/58% 42% 58% 42%}100%{transform:translate(-6vmax,12vmax) rotate(-70deg) scale(.9);border-radius:60% 40% 45% 55%/40% 60% 40% 60%}}
+@keyframes m3{0%{transform:translate(0,0) scale(1)}100%{transform:translate(30vmax,-14vmax) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.blobs i{animation:none}}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--jam);padding:10px 16px;border-radius:99px;z-index:99}
+.skip:focus{left:8px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) var(--pad) 12px;background:rgba(121,24,41,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+header img{height:42px;filter:brightness(0) invert(1)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#fff;color:var(--jam);font-weight:700;text-decoration:none;padding:0 28px;border-radius:99px;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.pill.ghost{background:transparent;color:#fff;border:2px solid #fff}
+section{padding:clamp(56px,9vw,120px) var(--pad)}
+h1,h2{font-weight:700;line-height:.95;letter-spacing:-.025em}
+h1{font-size:clamp(50px,12.5vw,170px)}
+h2{font-size:clamp(38px,7vw,90px);margin-bottom:.45em}
+.tag{display:inline-block;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin-bottom:22px;opacity:.85}
+.lede{font-size:clamp(20px,2.4vw,28px);max-width:26ch;margin:26px 0 34px;font-weight:500;line-height:1.3}
+.hero{min-height:calc(100svh - 70px);display:flex;flex-direction:column;justify-content:center}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+
+/* key numbers: three big panels */
+.keys{padding-top:0;display:grid;gap:14px}
+.key{border-radius:34px;padding:clamp(26px,5vw,60px);display:grid;gap:8px;align-content:center;overflow:hidden}
+.key:nth-child(1){background:#fff;color:var(--jam)}
+.key:nth-child(2){background:var(--deep)}
+.key:nth-child(3){background:var(--pink);color:var(--jam)}
+.key b{font-size:clamp(88px,26vw,330px);line-height:.82;font-weight:700;letter-spacing:-.05em}
+.key p{font-size:clamp(22px,3vw,40px);font-weight:700;line-height:1.1;max-width:20ch}
+.key small{font-size:16px;font-weight:500;opacity:.8}
+.bars{display:flex;align-items:flex-end;gap:12px;height:70px;margin-top:10px}
+.bars i{display:block;border-radius:8px 8px 0 0;width:36px;background:currentColor}
+.bars i.s{height:7px;opacity:.45}.bars i.b{height:70px}
+@media(min-width:900px){.keys{grid-template-columns:repeat(3,1fr)}.key{min-height:640px}.key b{font-size:clamp(90px,10.5vw,170px)}}
+
+/* the wall: logos only, nothing to click */
+.wall{padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);pointer-events:none;-webkit-user-select:none;user-select:none}
+.wall li{list-style:none;border-right:1px solid var(--line);border-bottom:1px solid var(--line);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:12%}
+.wall img{object-fit:contain;filter:brightness(0) invert(1);-webkit-user-drag:none}
+/* logos saved with a solid background: d = dark mark on light, l = light mark on dark; the background drops out against the burgundy */
+.wall img.d{filter:grayscale(1) contrast(5) invert(1);mix-blend-mode:screen}
+.wall img.l{filter:grayscale(1) contrast(5) brightness(1.5);mix-blend-mode:screen}
+.wall img.n{filter:none}
+.wall .wm{font-weight:700;font-size:clamp(22px,6vw,34px);line-height:1;text-align:center}
+@media(min-width:700px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.wall li{aspect-ratio:4/3}.wall .wm{font-size:clamp(28px,3.6vw,54px)}}
+@media(min-width:1100px){.wall{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.svc div{background:#fff;color:var(--jam);border-radius:34px;padding:30px}
+.svc svg{width:96px;height:96px;margin-bottom:16px;display:block}
+.svc h3{font-size:32px;line-height:1}
+.svc p{margin-top:10px;font-weight:500}
+
+/* form */
+.form{background:#fff;color:var(--jam);border-radius:34px;padding:clamp(24px,5vw,56px);max-width:860px}
+.form h2{margin-bottom:.15em;display:flex;gap:.4em;flex-wrap:wrap;align-items:baseline}
+.form p.s{font-weight:500;margin-bottom:22px;max-width:46ch}
+label,legend{display:block;font-weight:700;margin:18px 0 6px;font-size:16px}
+input,select,textarea{width:100%;font:500 17px/1.3 "Samsung Sharp Sans",sans-serif;padding:14px 16px;border:2px solid var(--jam);border-radius:16px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none;min-height:52px}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--jam) 50%),linear-gradient(135deg,var(--jam) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
+textarea{min-height:110px;resize:vertical}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts label{margin:0;display:block}
+.opts input{position:absolute;opacity:0;width:1px;min-height:0}
+.opts span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 12px;border:2px solid var(--jam);border-radius:16px;cursor:pointer;font-weight:500}
+.opts input:checked+span{background:var(--jam);color:#fff}
+.opts input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.msg{margin-top:22px;padding:18px 20px;border-radius:18px;background:var(--pink);font-weight:500;display:none}
+.msg.show{display:block}
+.fine{font-size:14px;margin-top:16px;opacity:.8}
+.hp{position:absolute;left:-5000px}
+.err{color:#b3001b;font-size:14px;font-weight:500;display:none;margin-top:6px}
+.send{width:100%;background:var(--jam);color:#fff;margin-top:20px;min-height:58px;font-size:18px}
+.contact{margin-top:26px;padding-top:20px;border-top:2px solid var(--pink);font-weight:500;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 22px}
+.pad{height:max(28px,env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+<a class="skip" href="#enquire">Skip to enquire</a>
+<header>
+  <a href="#top" aria-label="JAM, back to top"><img src="assets/jam-logo.png" alt="JAM"></a>
+  <a class="pill" href="#enquire">Enquire</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <span class="tag">JAM Creative Agency &middot; Kuwait</span>
+  <h1>The creativity that pays for itself.</h1>
+  <p class="lede">Digital ads, branding and strategy for brands that want more money, not more likes.</p>
+  <div class="row"><a class="pill" style="background:#fff" href="#enquire">Let's talk</a><a class="pill ghost" href="#work">Our clients</a></div>
+</section>
+
+<section class="keys" aria-label="Key numbers">
+  <div class="key"><b>$130K+</b><p>from a $13K ad budget.</p>
+    <div class="bars" role="img" aria-label="Bar chart: 13 thousand dollars in, over 130 thousand dollars out"><i class="s"></i><i class="b"></i></div></div>
+  <div class="key"><b>$300K+</b><p>of ad spend managed.</p><small>Across food, retail, real estate, fashion and services.</small></div>
+  <div class="key"><b>60&times;</b><p>Return on ad spend for some of our clients.</p>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="w">
+  <h2 id="w">Trusted Jammers</h2>
+  <ul class="wall" id="wall" aria-label="Client logos"></ul>
+</section>
+
+<section aria-labelledby="s">
+  <span class="tag" id="s">What we do</span>
+  <div class="svc">
+    <div>
+      <svg viewBox="0 0 96 96" fill="none" stroke="#791829" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 80 L34 52 L50 64 L84 18"/><path d="M62 18h22v22"/><circle cx="34" cy="52" r="4" fill="#791829"/><circle cx="50" cy="64" r="4" fill="#791829"/></svg>
+      <h3>Digital ads</h3><p>Meta, Instagram, Google, WhatsApp, Snapchat, TikTok. Run to make money.</p></div>
+    <div>
+      <!-- the artsy one: colour overlap, a loose brush stroke and a spark -->
+      <svg viewBox="0 0 96 96" aria-hidden="true"><g style="mix-blend-mode:multiply"><circle cx="36" cy="38" r="26" fill="#791829"/><circle cx="62" cy="42" r="26" fill="#f3d6da"/><circle cx="48" cy="64" r="22" fill="#d8566b" opacity=".9"/></g><path d="M8 84 C26 62 44 92 62 70 S84 62 90 52" fill="none" stroke="#3b0a13" stroke-width="5" stroke-linecap="round"/><path d="M78 10 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" fill="#3b0a13"/></svg>
+      <h3>Branding and design</h3><p>Identities that look expensive and sell like it.</p></div>
+    <div>
+      <svg viewBox="0 0 96 96" fill="none" stroke="#791829" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 84V12"/><path d="M18 16h52l-12 16 12 16H18"/><circle cx="18" cy="84" r="4" fill="#791829"/></svg>
+      <h3>Strategy</h3><p>The idea and the plan, before the first KD is spent.</p></div>
+  </div>
+</section>
+
+<section id="enquire" aria-labelledby="e">
+  <form class="form" id="f1" novalidate>
+    <h2 id="e">Let's talk.</h2>
+    <p class="s">We take on a few serious brands at a time. Projects start at 2,000 KD.</p>
+    <div class="hp" aria-hidden="true"><label>Leave empty<input tabindex="-1" autocomplete="off" id="hp"></label></div>
+    <label for="name">Your name</label><input id="name" autocomplete="name" required>
+    <div class="err" id="e-name">Please add your name.</div>
+    <label for="brand">Brand or company</label><input id="brand" autocomplete="organization" required>
+    <div class="err" id="e-brand">Please add the brand.</div>
+    <label for="need">What do you need?</label>
+    <select id="need" required><option value="">Choose one</option><option>Digital ads</option><option>Branding and design</option><option>Strategy</option><option>All of it</option></select>
+    <div class="err" id="e-need">Please choose one.</div>
+    <fieldset style="border:0;padding:0;min-width:0"><legend>What can you invest? (KD)</legend>
+      <div class="opts" role="radiogroup">
+        <label><input type="radio" name="bud" value="2000"><span>2,000 to 4,000</span></label>
+        <label><input type="radio" name="bud" value="4000"><span>4,000 to 8,000</span></label>
+        <label><input type="radio" name="bud" value="8000"><span>8,000 to 15,000</span></label>
+        <label><input type="radio" name="bud" value="15000"><span>15,000 +</span></label>
+      </div>
+      <div class="err" id="e-bud">Please choose one.</div>
+    </fieldset>
+    <label for="goal">The goal, in one line</label><textarea id="goal" required></textarea>
+    <div class="err" id="e-goal">Please add a line.</div>
+    <p class="fine">Pressing send opens WhatsApp with your message ready to go to JAM. Nothing is stored on this site, and we only use it to reply to you.</p>
+    <button class="pill send" type="submit">Send on WhatsApp</button>
+    <div class="msg" id="ok" role="status"></div>
+    <div class="msg" id="no" role="status"></div>
+    <p class="contact"><span>Sharq, Kuwait</span><span>@thejamguys</span><span>hey@thejamguys.com</span></p>
+  </form>
+</section>
+</main>
+<div class="pad"></div>
+
+<script>
+// ---- the wall. Drop a logo file into assets/logos/ named by the "f" value (PNG, transparent, any colour). No file yet: the name is set in type.
+const CLIENTS=[
+ // biggest company first, smallest last. f = file name in assets/logos/ (png or svg). m: d = dark mark on a light background, l = light mark on dark, n = keep own colours.
+ {n:"Boubyan Bank",f:"boubyan-bank"},{n:"Talabat",f:"talabat"},{n:"Kharafi Global",f:"kharafi-global",m:"d"},{n:"Jahez",f:"jahez"},
+ {n:"URC",f:"urc-full",m:"n"},{n:"Johnny Rockets",f:"johnny-rockets-script"},{n:"Bayan Dental",f:"bayan-dental"},{n:"Nino",f:"nino",m:"l"},
+ {n:"Beastro",f:"beastro"},{n:"Leila",f:"leila"},{n:"Kateh",f:"kateh",m:"d"},{n:"Baker and Spice",f:"baker-and-spice"},
+ {n:"Gastronomica",f:"gastronomica"},{n:"Dubai Chrono",f:"dubai-chrono"},{n:"EEMC",f:"eemc"},{n:"WOW Catering",f:"wow-catering-c"},
+ {n:"Matbakhi",f:"matbakhi-b"},{n:"Baked",f:"baked"},{n:"CAF",f:"caf"},{n:"Kolata",f:"kolata-b"},
+ {n:"Oh G!",f:"oh-g-b"},{n:"Swirl Bros",f:"swirl-bros"},{n:"Jon",f:"jon",m:"d"},{n:"BRW",f:"brw-coffee"},{n:"Bamteek",f:"bamteek-b"}
+];
+const wall=document.getElementById("wall");
+const SIZED=[];
+// Crop a logo to its ink (ignoring stray specks) so every logo is measured by the logo itself, not by empty margin.
+function crop(img){
+  try{
+    const W0=img.naturalWidth||300,H0=img.naturalHeight||150,sc=600/Math.max(W0,H0),w=Math.max(1,Math.round(W0*sc)),h=Math.max(1,Math.round(H0*sc));
+    const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d",{willReadFrequently:true});x.drawImage(img,0,0,w,h);
+    const d=x.getImageData(0,0,w,h).data,at=(px,py)=>(py*w+px)*4,cs=[[0,0],[w-1,0],[0,h-1],[w-1,h-1]];
+    const clear=cs.every(([a,b])=>d[at(a,b)+3]<20);
+    const lum=i=>.3*d[i]+.59*d[i+1]+.11*d[i+2];
+    const bg=clear?0:cs.reduce((s,[a,b])=>s+lum(at(a,b)),0)/4;
+    const R=new Array(h).fill(0),C=new Array(w).fill(0);
+    for(let py=0;py<h;py++)for(let px=0;px<w;px++){const i=at(px,py);const ink=clear?d[i+3]>40:(d[i+3]>40&&Math.abs(lum(i)-bg)>45);if(ink){R[py]++;C[px]++;}}
+    const first=a=>a.findIndex(v=>v>=9),last=a=>a.length-1-[...a].reverse().findIndex(v=>v>=9);
+    let x0=first(C),x1=last(C),y0=first(R),y1=last(R);
+    if(x0<0||y0<0||x1<=x0||y1<=y0)return null;
+    x0=Math.max(0,x0-2);y0=Math.max(0,y0-2);x1=Math.min(w-1,x1+2);y1=Math.min(h-1,y1+2);
+    const o=document.createElement("canvas");o.width=x1-x0+1;o.height=y1-y0+1;o.getContext("2d").drawImage(c,x0,y0,o.width,o.height,0,0,o.width,o.height);
+    return{url:o.toDataURL("image/png"),r:o.width/o.height};
+  }catch(e){return null;}
+}
+// Same visual weight for every logo: equal area, capped by the cell's width and height.
+function size(){
+  SIZED.forEach(({li,i,r})=>{
+    const cw=li.clientWidth,ch=li.clientHeight,maxW=cw*.8,maxH=ch*.55;
+    let w=Math.min(maxW,Math.sqrt(.15*cw*ch*r)),h=w/r;
+    if(h>maxH){h=maxH;w=h*r;}
+    i.style.width=w+"px";i.style.height=h+"px";
+  });
+}
+CLIENTS.forEach(c=>{
+  const li=document.createElement("li"),i=new Image();
+  i.alt=c.n;i.draggable=false;if(c.m)i.className=c.m;
+  const text=()=>{const d=document.createElement("div");d.className="wm";d.textContent=c.n;i.replaceWith(d);};
+  let tried=0;const t=new Image();
+  t.onload=()=>{const k=crop(t);if(k){i.src=k.url;SIZED.push({li,i,r:k.r});}else{i.src=t.src;SIZED.push({li,i,r:(t.naturalWidth||3)/(t.naturalHeight||1)});}size();};
+  t.onerror=()=>{if(!tried++){t.src="assets/logos/"+c.f+".svg";}else text();};
+  t.src="assets/logos/"+c.f+".png";
+  li.appendChild(i);wall.appendChild(li);
+});
+addEventListener("resize",size);
+// ---- the form. MIN is the lowest budget we take on.
+const MIN=2000, WA="96555012050";
+const $=id=>document.getElementById(id);
+$("f1").addEventListener("submit",e=>{
+  e.preventDefault();
+  ["ok","no"].forEach(i=>$(i).className="msg");
+  if($("hp").value) return;
+  const bud=document.querySelector("input[name=bud]:checked");
+  const checks=[["name",$("name").value.trim()],["brand",$("brand").value.trim()],["need",$("need").value],["bud",bud],["goal",$("goal").value.trim()]];
+  let bad=false;
+  checks.forEach(([k,v])=>{const x=$("e-"+k); x.style.display=v?"none":"block"; if(!v) bad=true;});
+  if(bad) return;
+  if(+bud.value<MIN){$("no").textContent="Thank you. We work with projects from 2,000 KD. Follow @thejamguys and come back when the budget grows.";$("no").className="msg show";return;}
+  const text=`Hi JAM, I'm ${$("name").value.trim()} from ${$("brand").value.trim()}.\nNeed: ${$("need").value}\nInvestment (KD): ${bud.nextElementSibling.textContent}\nGoal: ${$("goal").value.trim()}`;
+  $("ok").textContent="Thank you. WhatsApp is opening with your message. Press send there and we will reply.";
+  $("ok").className="msg show";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text),"_blank","noopener");
+});
+</script>
+</body>
+</html>
