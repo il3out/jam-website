@@ -34,7 +34,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--jam);padding:10px 16px;border-radius:99px;z-index:99}
 .skip:focus{left:8px}
-header{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) var(--pad) 12px;background:none}
+header{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) max(var(--pad),calc((100vw - 1400px)/2 + var(--pad))) 12px;background:none}
 header img{height:42px;filter:brightness(0) invert(1)}
 .pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#fff;color:var(--jam);font-weight:700;text-decoration:none;padding:0 28px;border-radius:99px;border:0;font-size:17px;cursor:pointer;font-family:inherit}
 .pill.ghost{background:transparent;color:#fff;border:2px solid #fff}
@@ -59,7 +59,8 @@ h2{font-size:clamp(38px,7vw,90px);margin-bottom:.45em}
 .bars{display:flex;align-items:flex-end;gap:12px;height:70px;margin-top:10px}
 .bars i{display:block;border-radius:8px 8px 0 0;width:36px;background:currentColor}
 .bars i.s{height:7px;opacity:.45}.bars i.b{height:70px}
-@media(min-width:900px){.keys{grid-template-columns:repeat(3,1fr)}.key{min-height:640px}.key b{font-size:clamp(90px,10.5vw,170px)}}
+@media(min-width:900px){.keys{grid-template-columns:repeat(3,minmax(0,1fr))}.key{min-height:420px;padding:clamp(28px,3vw,48px)}.key b{font-size:clamp(60px,6.6vw,108px)}.key p{font-size:clamp(20px,1.9vw,30px)}}
+main>section{max-width:1400px;margin-left:auto;margin-right:auto}
 
 /* the wall: logos only, nothing to click */
 .wall{padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);pointer-events:none;-webkit-user-select:none;user-select:none}
@@ -81,7 +82,7 @@ h2{font-size:clamp(38px,7vw,90px);margin-bottom:.45em}
 .svc p{margin-top:10px;font-weight:500}
 
 /* form */
-.form{background:#fff;color:var(--jam);border-radius:34px;padding:clamp(24px,5vw,56px);max-width:860px}
+.form{background:#fff;color:var(--jam);border-radius:34px;padding:clamp(24px,5vw,56px);max-width:860px;margin-left:auto;margin-right:auto}
 .form h2{margin-bottom:.15em;display:flex;gap:.4em;flex-wrap:wrap;align-items:baseline}
 .form p.s{font-weight:500;margin-bottom:22px;max-width:46ch}
 label,legend{display:block;font-weight:700;margin:18px 0 6px;font-size:16px}
@@ -127,11 +128,6 @@ textarea{min-height:110px;resize:vertical}
   </div>
 </section>
 
-<section id="work" aria-labelledby="w">
-  <h2 id="w">Trusted Jammers</h2>
-  <ul class="wall" id="wall" aria-label="Client logos"></ul>
-</section>
-
 <section aria-labelledby="s">
   <span class="tag" id="s">What we do</span>
   <div class="svc">
@@ -146,6 +142,11 @@ textarea{min-height:110px;resize:vertical}
       <svg viewBox="0 0 96 96" fill="none" stroke="#791829" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 84V12"/><path d="M18 16h52l-12 16 12 16H18"/><circle cx="18" cy="84" r="4" fill="#791829"/></svg>
       <h3>Strategy</h3><p>The idea and the plan, before the first KD is spent.</p></div>
   </div>
+</section>
+
+<section id="work" aria-labelledby="w">
+  <h2 id="w">Trusted Jammers</h2>
+  <ul class="wall" id="wall" aria-label="Client logos"></ul>
 </section>
 
 <section id="enquire" aria-labelledby="e">
