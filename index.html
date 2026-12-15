@@ -34,17 +34,17 @@ a{color:inherit}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--jam);padding:10px 16px;border-radius:99px;z-index:99}
 .skip:focus{left:8px}
-header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) var(--pad) 12px;background:rgba(121,24,41,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+header{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) var(--pad) 12px;background:none}
 header img{height:42px;filter:brightness(0) invert(1)}
 .pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#fff;color:var(--jam);font-weight:700;text-decoration:none;padding:0 28px;border-radius:99px;border:0;font-size:17px;cursor:pointer;font-family:inherit}
 .pill.ghost{background:transparent;color:#fff;border:2px solid #fff}
 section{padding:clamp(56px,9vw,120px) var(--pad)}
 h1,h2{font-weight:700;line-height:.95;letter-spacing:-.025em}
-h1{font-size:clamp(50px,12.5vw,170px)}
+h1{font-size:clamp(36px,8.5vw,110px)}
 h2{font-size:clamp(38px,7vw,90px);margin-bottom:.45em}
 .tag{display:inline-block;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin-bottom:22px;opacity:.85}
 .lede{font-size:clamp(20px,2.4vw,28px);max-width:26ch;margin:26px 0 34px;font-weight:500;line-height:1.3}
-.hero{min-height:calc(100svh - 70px);display:flex;flex-direction:column;justify-content:center}
+.hero{min-height:100svh;padding-top:96px;display:flex;flex-direction:column;justify-content:center}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
 
 /* key numbers: three big panels */
@@ -114,7 +114,6 @@ textarea{min-height:110px;resize:vertical}
 
 <main id="top">
 <section class="hero">
-  <span class="tag">JAM Creative Agency &middot; Kuwait</span>
   <h1>The creativity that pays for itself.</h1>
   <p class="lede">Digital ads, branding and strategy for brands that want more money, not more likes.</p>
   <div class="row"><a class="pill" style="background:#fff" href="#enquire">Let's talk</a><a class="pill ghost" href="#work">Our clients</a></div>
