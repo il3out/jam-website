@@ -8,6 +8,9 @@
 <meta property="og:title" content="JAM Creative Agency">
 <meta property="og:description" content="The creativity that pays for itself. Kuwait.">
 <meta name="theme-color" content="#791829">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon-square.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
@@ -49,17 +52,17 @@ h2{font-size:clamp(38px,7vw,90px);margin-bottom:.45em}
 
 /* key numbers: three big panels */
 .keys{padding-top:0;display:grid;gap:14px}
-.key{border-radius:34px;padding:clamp(26px,5vw,60px);display:grid;gap:8px;align-content:center;overflow:hidden}
+.key{border-radius:34px;padding:clamp(24px,3vw,44px);display:grid;gap:8px;align-content:end;overflow:hidden;container-type:inline-size;min-height:260px}
 .key:nth-child(1){background:#fff;color:var(--jam)}
 .key:nth-child(2){background:var(--deep)}
 .key:nth-child(3){background:var(--pink);color:var(--jam)}
-.key b{font-size:clamp(88px,26vw,330px);line-height:.82;font-weight:700;letter-spacing:-.05em}
-.key p{font-size:clamp(22px,3vw,40px);font-weight:700;line-height:1.1;max-width:20ch}
+.key b{font-size:clamp(44px,26cqi,150px);line-height:.85;font-weight:700;letter-spacing:-.05em;white-space:nowrap}
+.key p{font-size:clamp(18px,8cqi,34px);font-weight:700;line-height:1.1;max-width:20ch}
 .key small{font-size:16px;font-weight:500;opacity:.8}
 .bars{display:flex;align-items:flex-end;gap:12px;height:70px;margin-top:10px}
 .bars i{display:block;border-radius:8px 8px 0 0;width:36px;background:currentColor}
 .bars i.s{height:7px;opacity:.45}.bars i.b{height:70px}
-@media(min-width:900px){.keys{grid-template-columns:repeat(3,minmax(0,1fr))}.key{min-height:420px;padding:clamp(28px,3vw,48px)}.key b{font-size:clamp(60px,6.6vw,108px)}.key p{font-size:clamp(20px,1.9vw,30px)}}
+@media(min-width:900px){.keys{grid-template-columns:repeat(3,minmax(0,1fr))}.key{min-height:300px}}
 main>section{max-width:1400px;margin-left:auto;margin-right:auto}
 
 /* the wall: logos only, nothing to click */
